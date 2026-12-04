@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/materialize.css">
+          <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+          <script>
+        function mostrarMensaje(){
+            alert('falta mesj');
+        }
+      </script>
+<style>
+         body {
+            background-image:url("img/f.avif");
+            background-size:cover;
+            background-position:no-repeat;
+            background-attachment:fixed;
+            
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333333;
+       }
+    h1 {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-weight: 700;
+      color: #70a2d1;
+      letter-spacing: -0.5px; }
+    h2 {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', sans-serif;
+      font-weight: 600;
+      color: #4a5568;}  
+    </style>
+</head>
+<body>
+    <div class="navbar-fixed">
+    <nav>
+    <div class="nav-wrapper grey lighten-5">
+      <a href="#!" class="brand-logo"><i class="material-icons">cloud</i>Logo</a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="sass.html"><i class="material-icons">search</i></a></li>
+        <li><a href="badges.html"><i class="material-icons">view_module</i></a></li>
+        <li><a href="collapsible.html"><i class="material-icons">refresh</i></a></li>
+        <li><a href="mobile.html"><i class="material-icons">more_vert</i></a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+  <div class="login">
+
+    <h1>Bienvenido</h1>
+
+    <p>Ingresa a tu cuenta</p>
+
+    <form>
+
+        <label>Nombre de usuario</label>
+
+        <input type="text" placeholder="Ingresa tu nombre">
+
+        <label>Contraseña</label>
+
+        <input type="password" placeholder="Ingresa tu contraseña">
+
+        <button type="submit">Iniciar sesión</button>
+
+    </form>
+
+    <p>¿No tienes cuenta? Regístrate</p>
+    </div>
+    <div class="card-panel transparent white-text z-depth-3" style="backdrop-filter: blur(10px); border-radius: 20px;">
+  <h5>Tu Título</h5>
+  <p>Tu texto aquí adentro.</p>
+</div>
+<div class="card-panel white-text z-depth-3" style="background-color: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);">
+  <h5>Tu Título</h5>
+  <p>Tu texto aquí adentro.</p>
+</div>
+<div class="card-panel transparent white-text z-depth-2 hoverable">
+  <h5>Tu Título</h5>
+  <p>Tu texto aquí adentro.</p>
+</div>
+<div class="card-panel white-text z-depth-2 hoverable" style="background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); border-radius: 15px;">
+  <h5>Tu Título</h5>
+  <p>Tu texto aquí adentro.</p>
+</div>
+<div class="card-panel white-text hoverable valign-wrapper" 
+     style="width: 260px; height: 260px; margin: auto; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border-radius: 20px; border: 2px solid #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.8), inset 0 0 15px rgba(255, 255, 255, 0.4);">
+  
+  <div class="center-align" style="width: 100%;">
+    <h5>Tu Título</h5>
+    <p>Tu texto aquí adentro.</p>
+  </div>
+
+</div>
+<div class="card-panel white-text hoverable valign-wrapper" 
+     style="width: 320px; height: 320px; margin: auto; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border-radius: 20px; border: 2px solid #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.8), inset 0 0 15px rgba(255, 255, 255, 0.4);">
+  
+  <form style="width: 100%;" action="#" method="POST">
+    <h5 class="center-align" style="margin-top: 0; margin-bottom: 15px;">Iniciar Sesión</h5>
+
+    <!-- Campo de Usuario / Nombre -->
+    <div class="input-field" style="margin-bottom: 10px;">
+      <input id="usuario" type="text" class="white-text validate" required>
+      <label for="usuario" class="white-text">Nombre de usuario</label>
+    </div>
+
+    <!-- Campo de Contraseña -->
+    <div class="input-field" style="margin-bottom: 20px;">
+      <input id="password" type="password" class="white-text validate" required>
+      <label for="password" class="white-text">Contraseña</label>
+    </div>
+
+    <!-- Botón de entrar -->
+    <div class="center-align">
+      <button class="btn waves-effect waves-light white black-text" type="submit" style="border-radius: 20px; font-weight: bold;">
+        Entrar
+      </button>
+    </div>
+  </form>
+
+</div>
+<div class="card-panel white-text hoverable valign-wrapper" 
+     style="width: 320px; height: 320px; margin: auto; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border-radius: 20px; border: 2px solid #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.8), inset 0 0 15px rgba(255, 255, 255, 0.4);">
+  
+  <form style="width: 100%;" action="#" method="POST">
+    <h5 class="center-align" style="margin-top: 0; margin-bottom: 20px;">Iniciar Sesión</h5>
+
+    <!-- Campo de Usuario -->
+    <div style="margin-bottom: 15px;">
+      <input type="text" placeholder="Nombre de usuario" class="white-text" required
+             style="border-bottom: 1px solid #ffffff; box-shadow: none;">
+    </div>
+
+    <!-- Campo de Contraseña -->
+    <div style="margin-bottom: 25px;">
+      <input type="password" placeholder="Contraseña" class="white-text" required
+             style="border-bottom: 1px solid #743e3e; box-shadow: none;">
+    </div>
+
+    <!-- Botón de entrar -->
+    <div class="center-align">
+      <button class="btn waves-effect waves-light white black-text" type="submit" style="border-radius: 20px; font-weight: bold;">
+        Entrar
+      </button>
+    </div>
+  </form>
+
+</div>
+</body>
+</html>
